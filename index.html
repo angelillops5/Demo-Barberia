@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Black Crown Barber Studio. Cortes de pelo, arreglo de barba y estilo masculino.">
+<title>Black Crown | Barber Studio</title>
+
+<style>
+:root {
+    --gold: #d4af37;
+    --black: #101010;
+    --gray: #1c1c1c;
+    --white: #f5f5f5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--black);
+    color: var(--white);
+    line-height: 1.6;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px 6%;
+    background: #080808;
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    color: var(--gold);
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+    background:
+        linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.85)),
+        url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1800&q=85')
+        center/cover;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 8vw, 85px);
+    line-height: 1.1;
+    letter-spacing: 5px;
+    margin: 20px 0;
+}
+
+.gold {
+    color: var(--gold);
+}
+
+.subtitle {
+    letter-spacing: 5px;
+    font-size: 14px;
+    color: var(--gold);
+}
+
+.hero p {
+    max-width: 550px;
+    margin: 20px auto 30px;
+    color: #ddd;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--gold);
+    color: #111;
+    padding: 15px 28px;
+    border: 0;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.btn:hover {
+    background: #f0d275;
+    transform: translateY(-2px);
+}
+
+section {
+    padding: 75px 6%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.description {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card {
+    background: var(--gray);
+    padding: 30px;
+    border: 1px solid #333;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.card:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #aaa;
+}
+
+.price {
+    font-size: 32px;
+    color: var(--gold);
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.about {
+    background: #181818;
+    text-align: center;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    color: #bbb;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.contact {
+    text-align: center;
+    background: #181818;
+}
+
+.hours {
+    max-width: 450px;
+    margin: 25px auto;
+}
+
+.hours div {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    border-bottom: 1px solid #333;
+}
+
+footer {
+    padding: 30px 20px;
+    text-align: center;
+    color: #aaa;
+    font-size: 14px;
+}
+
+.demo {
+    background: var(--gold);
+    color: #111;
+    padding: 8px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+dialog {
+    background: #222;
+    color: white;
+    border: 1px solid var(--gold);
+    border-radius: 12px;
+    padding: 30px;
+    width: min(90%, 420px);
+    margin: auto;
+}
+
+dialog::backdrop {
+    background: rgba(0,0,0,.8);
+}
+
+dialog p {
+    margin: 20px 0;
+}
+
+@media(max-width:600px) {
+    nav {
+        justify-content: center;
+        text-align: center;
+    }
+
+    section {
+        padding: 50px 5%;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .heading {
+        font-size: 29px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="demo">
+    WEB DEMOSTRATIVA · NEGOCIO FICTICIO
+</div>
+
+<nav>
+    <div class="logo">BLACK CROWN</div>
+    <div>
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+</nav>
+
+<header class="hero" id="inicio">
+    <div>
+        <div class="subtitle">ESTILO · PRECISIÓN · ACTITUD</div>
+
+        <h1>BLACK <span class="gold">CROWN</span></h1>
+
+        <h2>BARBER STUDIO</h2>
+
+        <p>
+            Más que un corte de pelo. Una experiencia
+            diseñada para sacar tu mejor versión.
+        </p>
+
+        <button class="btn" onclick="reservar()">
+            RESERVAR CITA
+        </button>
+    </div>
+</header>
+
+<section id="servicios">
+
+    <h2 class="heading">Nuestros <span class="gold">servicios</span></h2>
+
+    <p class="description">
+        Cada detalle cuenta. Encuentra tu estilo.
+    </p>
+
+    <div class="cards">
+
+        <article class="card">
+            <h3>Corte clásico</h3>
+            <p>Corte personalizado, acabado profesional y asesoramiento de estilo.</p>
+            <div class="price">15 €</div>
+        </article>
+
+        <article class="card">
+            <h3>Degradado premium</h3>
+            <p>Fade de precisión con acabado detallado y peinado.</p>
+            <div class="price">18 €</div>
+        </article>
+
+        <article class="card">
+            <h3>Arreglo de barba</h3>
+            <p>Perfilado, diseño y cuidado profesional de la barba.</p>
+            <div class="price">10 €</div>
+        </article>
+
+        <article class="card">
+            <h3>Corte + barba</h3>
+            <p>La experiencia completa para renovar tu imagen.</p>
+            <div class="price">25 €</div>
+        </article>
+
+    </div>
+
+</section>
+
+<section class="about">
+
+    <h2 class="heading">Nuestra <span class="gold">filosofía</span></h2>
+
+    <p>
+        En Black Crown creemos que un buen corte es mucho
+        más que una cuestión de imagen. Es personalidad,
+        confianza y atención al detalle. Combinamos las
+        técnicas tradicionales de barbería con las
+        tendencias actuales para ofrecer una experiencia
+        única.
+    </p>
+
+</section>
+
+<section id="galeria">
+
+    <h2 class="heading">Nuestro <span class="gold">estilo</span></h2>
+
+    <p class="description">Inspiración y pasión por la barbería.</p>
+
+    <div class="gallery">
+
+        <img
+        src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=80"
+        alt="Interior de barbería"
+        loading="lazy">
+
+        <img
+        src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=80"
+        alt="Servicio profesional de barbería"
+        loading="lazy">
+
+        <img
+        src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=80"
+        alt="Estilo y cuidado masculino"
+        loading="lazy">
+
+    </div>
+
+</section>
+
+<section class="contact" id="contacto">
+
+    <h2 class="heading">Ven a <span class="gold">visitarnos</span></h2>
+
+    <p class="description">Tu próximo cambio de imagen empieza aquí.</p>
+
+    <h3>Horario de apertura</h3>
+
+    <div class="hours">
+        <div>
+            <span>Lunes - Viernes</span>
+            <span>09:00 - 20:00</span>
+        </div>
+
+        <div>
+            <span>Sábado</span>
+            <span>09:00 - 14:00</span>
+        </div>
+
+        <div>
+            <span>Domingo</span>
+            <span>Cerrado</span>
+        </div>
+    </div>
+
+    <p>Ubicación de ejemplo · Zaragoza, España</p>
+
+    <br>
+
+    <button class="btn" onclick="reservar()">
+        RESERVAR POR WHATSAPP
+    </button>
+
+</section>
+
+<footer>
+    <p class="gold">BLACK CROWN BARBER STUDIO</p>
+    <p>© 2026 · Proyecto demostrativo</p>
+    <p>Diseño y desarrollo web por Angel.</p>
+</footer>
+
+<dialog id="reserva">
+    <h2 class="gold">Reserva tu cita</h2>
+    <p>
+        Esta página es una demostración. En la versión
+        personalizada, este botón abrirá directamente
+        el WhatsApp de la barbería con un mensaje
+        de reserva.
+    </p>
+    <button class="btn" onclick="document.getElementById('reserva').close()">
+        Cerrar
+    </button>
+</dialog>
+
+<script>
+function reservar() {
+    document.getElementById('reserva').showModal();
+}
+</script>
+
+</body>
+</html>
